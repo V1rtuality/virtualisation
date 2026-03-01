@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Virtualisation | Official Site</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- НАВИГАЦИЯ -->
+    <nav>
+        <button onclick="showPage('page1')">Главная</button>
+        <button onclick="showPage('page2')">О нас</button>
+        <button onclick="showPage('page3')">Патчи</button>
+        <button onclick="showPage('page4')">Приложения</button>
+        <button onclick="showPage('page5')">Ресурсы</button>
+    </nav>
+
+    <!-- СТРАНИЦА 1: ГЛАВНАЯ (Как на фото) -->
+    <section id="page1" class="page active">
+        <div class="logo-container">
+            <div class="vs-logo">VS</div>
+            <h1>VIRTUALISATION</h1>
+            <p class="subtitle">STABLE BUILD // MARCH 2026</p>
+        </div>
+        <div class="button-grid">
+            <button class="glass-btn">НЕ БЕРЕМ ИНФУ</button>
+            <button class="glass-btn">НЕ ХРАНИМ ИНФУ</button>
+            <button class="glass-btn">НЕ РАЗГЛАШАЕМ ИНФУ</button>
+        </div>
+    </section>
+
+    <!-- СТРАНИЦА 2: О КОМПАНИИ -->
+    <section id="page2" class="page">
+        <h2>О компании</h2>
+        <p>Virtualisation — это проект, создаваемый одним 11-летним программистом.</p>
+        <p>Мои ресурсы можно скачать на 5 странице.</p>
+    </section>
+
+    <!-- СТРАНИЦА 3: ПАТЧИ -->
+    <section id="page3" class="page">
+        <h2>Патчи обновлений</h2>
+        <div class="update-log">
+            <p><strong>v1.0.2:</strong> Исправлены баги интерфейса.</p>
+            <p><strong>v1.0.1:</strong> Оптимизация ядра Traut.</p>
+        </div>
+    </section>
+
+    <!-- СТРАНИЦА 4: О ПРИЛОЖЕНИЯХ -->
+    <section id="page4" class="page">
+        <h2>Наши разработки</h2>
+        <p>Мы создаем легкие и быстрые инструменты для работы в сети.</p>
+    </section>
+
+    <!-- СТРАНИЦА 5: РЕСУРСЫ -->
+    <section id="page5" class="page">
+        <h2>Загрузки</h2>
+        <div class="download-card">
+            <h3>Traut Browser</h3>
+            <p>Сверхлегкий браузер на базе Rust & Tauri.</p>
+            <a href="#" class="download-link">Скачать .exe</a>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

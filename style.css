@@ -1,0 +1,61 @@
+body {
+    background-color: #050505;
+    color: #ffffff;
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+nav { margin: 20px; }
+nav button {
+    background: none;
+    border: 1px solid #444;
+    color: #aaa;
+    padding: 8px 15px;
+    cursor: pointer;
+    margin: 0 5px;
+    transition: 0.3s;
+}
+nav button:hover { border-color: #00d4ff; color: #fff; }
+
+.page { display: none; text-align: center; width: 80%; max-width: 800px; margin-top: 50px; }
+.active { display: block; animation: fadeIn 0.5s ease; }
+
+@keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+
+/* Стилизация Логотипа */
+.vs-logo {
+    font-size: 80px;
+    font-weight: bold;
+    border: 8px solid #3a6ea5;
+    display: inline-block;
+    padding: 10px 30px;
+    color: #3a6ea5;
+    box-shadow: 10px 10px 0px #1a2a4a;
+    margin-bottom: 20px;
+}
+
+h1 { letter-spacing: 10px; font-size: 2.5rem; margin: 10px 0; }
+.subtitle { color: #555; font-size: 0.8rem; letter-spacing: 3px; }
+
+/* Стеклянные кнопки из фото */
+.button-grid { display: flex; gap: 20px; justify-content: center; margin-top: 40px; }
+.glass-btn {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid #333;
+    padding: 15px 25px;
+    color: #888;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 0.7rem;
+    letter-spacing: 2px;
+    transition: 0.4s;
+}
+.glass-btn:hover {
+    background: rgba(255, 255, 255, 0.1);
+    color: #fff;
+    border-color: #00d4ff;
+    box-shadow: 0 0 15px rgba(0, 212, 255, 0.3);
+}
